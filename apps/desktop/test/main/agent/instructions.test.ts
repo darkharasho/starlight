@@ -16,9 +16,11 @@ describe('agent instructions', () => {
       }
     });
 
-    it(`forbids absolute addresses and multiplayer (${label})`, () => {
+    it(`forbids absolute addresses and competitive multiplayer (${label})`, () => {
       expect(text).toMatch(/never absolute/i);
-      expect(text).toMatch(/single-player games only/i);
+      expect(text).toMatch(/co-op and casual multiplayer games are fine/i);
+      expect(text).toMatch(/never help with competitive play/i);
+      expect(text).toMatch(/refuses games with anti-cheat/i);
       expect(text).toMatch(/verify\.range/);
       expect(text).toMatch(/list_cheats/);
       expect(text).toMatch(/approve/i);

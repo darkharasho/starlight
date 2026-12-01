@@ -33,7 +33,7 @@ describe('detectAntiCheat', () => {
   });
   it('message text', () => {
     expect(antiCheatMessage({ name: 'BattlEye', module: 'm' })).toBe(
-      "BattlEye is running in this game, so Starlight won't attach. Starlight only works with single-player games that don't have anti-cheat running.");
+      "BattlEye is running in this game, so Starlight won't attach. Starlight only works with games that don't have anti-cheat running.");
   });
 });
 

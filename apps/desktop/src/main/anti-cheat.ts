@@ -42,5 +42,5 @@ export async function detectAntiCheat(
 }
 
 export function antiCheatMessage(hit: AntiCheatHit): string {
-  return `${hit.name} is running in this game, so Starlight won't attach. Starlight only works with single-player games that don't have anti-cheat running.`;
+  return `${hit.name} is running in this game, so Starlight won't attach. Starlight only works with games that don't have anti-cheat running.`;
 }
